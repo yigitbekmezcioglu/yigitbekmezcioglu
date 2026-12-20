@@ -24,15 +24,13 @@
 
 ## 01. whoami
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>✏️3rd grade high school student.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>🎸Get involved in music.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>🎓B2 Level English</em>
 
-> nobody owns a fox.
 
----
 
 ## 02. tech & tools
 
@@ -52,7 +50,6 @@
 
 </div>
 
----
 
 ## 03. github stats
 
@@ -68,14 +65,14 @@
 
 </div>
 
----
+
 
 ## 04. contribution snake
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigitbekmezcioglu/yigitbekmezcioglu/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 </div>
----
+
 
 ## 05. featured projects
 
@@ -87,15 +84,9 @@
 
 </div>
 
----
 
-## 06. currently
 
-- 🌱 Always learning something new.
-- 💻 Building and exploring new projects.
-- 🎨 Interested in development and design.
 
----
 
 <div align="center">
 
@@ -105,6 +96,6 @@
 
 <br/>
 
-> nobody owns a fox.
-
 </div>
+
+
