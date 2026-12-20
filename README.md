@@ -22,7 +22,7 @@
 
 ---
 
-## 01. whoami
+## About Me
 
 <em>✏️3rd grade high school student.</em>
 
@@ -32,7 +32,7 @@
 
 
 
-## 02. tech & tools
+## Tech & Tools
 
 <div align="center">
 
@@ -51,7 +51,7 @@
 </div>
 
 
-## 03. github stats
+## Github Stats
 
 <div align="center">
 
@@ -67,14 +67,14 @@
 
 
 
-## 04. contribution snake
+
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yigitbekmezcioglu/yigitbekmezcioglu/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 </div>
 
 
-## 05. featured projects
+## Featured Projects
 
 <div align="center">
 
