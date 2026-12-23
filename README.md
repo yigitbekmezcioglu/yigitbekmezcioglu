@@ -7,11 +7,8 @@
 
 <br/>
 
-<a href="mailto:epostaadresin@example.com">
+<a href="mailto:yigitbekmezcioglu@gmail.com">
 <img src="https://img.shields.io/badge/Email-C59BFF?style=for-the-badge&logo=gmail&logoColor=07050C" alt="Email" />
-</a>
-<a href="https://github.com/yigitbekmezcioglu">
-<img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <br/><br/>
